@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cakes | Crumb N’ Chill</title>
+  <style>
+    /* Base Styles */
+    body {
+      margin: 0;
+      font-family: 'Nunito', sans-serif;
+      background-color: #e7d3c1; /* Chocolate beige */
+      color: #4e342e;
+      text-align: center;
+    }
+
+    /* Logo Animation */
+    @keyframes logoBounce {
+      0% { transform: scale(0.8); opacity: 0; }
+      60% { transform: scale(1.05); opacity: 1; }
+      100% { transform: scale(1); }
+    }
+
+    .logo {
+      width: 120px;
+      margin: 20px auto;
+      display: block;
+      animation: logoBounce 1s ease-in-out;
+    }
+
+    /* Heading Animations */
+    @keyframes bounceIn {
+      0% { transform: scale(0.95); opacity: 0; }
+      60% { transform: scale(1.05); opacity: 1; }
+      100% { transform: scale(1); }
+    }
+
+    .title {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.5rem;
+      color: #e871a3;
+      animation: bounceIn 1s ease-in-out;
+    }
+
+    .subtitle {
+      font-size: 1.3rem;
+      font-style: italic;
+      color: #8d6e63;
+      margin-bottom: 20px;
+    }
+
+    /* Cake Section */
+    .cake {
+      margin: 40px auto;
+      max-width: 500px;
+      background: #fff3e0;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      animation: bounceIn 1s ease-in-out;
+    }
+
+    .cake img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    .cake h3 {
+      color: #d84315;
+      margin: 10px 0 5px;
+    }
+
+    /* Price Table */
+    table {
+      margin: 30px auto;
+      border-collapse: collapse;
+      width: 80%;
+    }
+
+    table, th, td {
+      border: 1px solid #6d4c41;
+    }
+
+    th, td {
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background: #e871a3;
+      color: white;
+    }
+
+    caption {
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 50px;
+      background: #d7ccc8;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #d84315;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Logo -->
+  <img src="https://www.shutterstock.com/image-vector/typography-bakery-logo-260nw-1088146343.jpg" alt="Crumb N’ Chill Logo" class="logo">
+
+  <!-- Main Heading -->
+  <h1 class="title">Crumb N’ Chill</h1>
+  <p class="subtitle">From our oven to your sweet escape</p>
+
+  <!-- Cake Items -->
+  <div class="cake">
+    <h3>Chocolate Fudge Cake</h3>
+    <p>Rich and decadent chocolate fudge cake, perfect for chocolate lovers.</p>
+    <img src="https://www.hickoryfarms.com/on/demandware.static/-/Sites-Web-Master-Catalog/default/dwee90ec6c/images/products/decadent-chocolate-fudge-layer-cake-064026-1.jpg" alt="Chocolate Fudge Cake">
+  </div>
+
+  <div class="cake">
+    <h3>Red Velvet Cake</h3>
+    <p>Classic red velvet cake with cream cheese frosting, a timeless favorite.</p>
+    <img src="https://www.modernhoney.com/wp-content/uploads/2017/12/Red-Velvet-Cake-12.jpg" alt="Red Velvet Cake">
+  </div>
+
+  <div class="cake">
+    <h3>Nutella Cake</h3>
+    <p>A chocolate lover's dream with a rich Nutella filling.</p>
+    <img src="https://caudesucre.com/wp-content/uploads/2017/04/nutella_cake-4.jpg" alt="Nutella Cake">
+  </div>
+
+  <div class="cake">
+    <h3>Blueberry Cake</h3>
+    <p>Light and fluffy blueberry cake, bursting with fresh blueberries.</p>
+    <img src="https://www.piesandtacos.com/wp-content/uploads/2024/06/Blueberry-Cake-7-scaled.jpg" alt="Blueberry Cake">
+  </div>
+
+  <div class="cake">
+    <h3>Mix Fruit Cake</h3>
+    <p>A delightful mix of seasonal fruits in a soft sponge cake.</p>
+    <img src="https://assets.winni.in/product/primary/2022/9/73478.jpeg?dpr=1&w=1000" alt="Mix Fruit Cake">
+  </div>
+
+  <div class="cake">
+    <h3>Ras Malai Cake</h3>
+    <p>Fusion of traditional Indian Ras Malai flavors in a soft cake.</p>
+    <img src="https://bakewithshivesh.com/wp-content/uploads/2021/04/IMG_3929-scaled.jpg" alt="Ras Malai Cake">
+  </div>
+
+  <div class="cake">
+    <h3>White Forest Cake</h3>
+    <p>White chocolate and cherries in a delicious twist on the classic.</p>
+    <img src="https://iambaker.net/wp-content/uploads/2024/05/White-Forest-Cake-3.jpg" alt="White Forest Cake">
+  </div>
+
+  <!-- Added New Cakes -->
+  <div class="cake">
+    <h3>Tiramisu Cake</h3>
+    <p>Layers of coffee-soaked sponge with creamy mascarpone, dusted with cocoa.</p>
+    <img src="https://images.squarespace-cdn.com/content/v1/539cc3c1e4b045b6dc9898db/1517676262333-TBSJF19ZYZ21F75PLT8A/image-asset.jpeg" alt="Tiramisu Cake">
+  </div>
+
+  <div class="cake">
+    <h3>Ferrero Rocher Cake</h3>
+    <p>Chocolate hazelnut sponge with Ferrero Rocher pieces and Nutella frosting.</p>
+    <img src="https://www.cakenchilldxb.ae/cdn/shop/products/ferrero-rocher-cakevendor-unknown-602817.jpg?v=1652546813" alt="Ferrero Rocher Cake">
+  </div>
+
+  <div class="cake">
+    <h3>Lotus Biscoff Cheesecake</h3>
+    <p>Creamy cheesecake infused with Lotus Biscoff spread, topped with crushed cookies.</p>
+    <img src="https://i.pinimg.com/originals/35/84/7e/35847eeec686e1fbd8d0f8052f6922ce.jpg" alt="Lotus Biscoff Cheesecake">
+  </div>
+
+  <div class="cake">
+    <h3>Oreo Overload Cake</h3>
+    <p>Chocolate sponge layered with Oreo cream and topped with Oreo chunks.</p>
+    <img src="https://thedomesticrebel.com/wp-content/uploads/2015/02/Mint-Oreo-Overload-Cake.jpg" alt="Oreo Overload Cake">
+  </div>
+
+  <div class="cake">
+    <h3>Pistachio Rose Cake</h3>
+    <p>Soft pistachio sponge with rose-flavored buttercream and edible petals.</p>
+    <img src="https://i.pinimg.com/originals/d9/5e/92/d95e92186daa1624f4406fea6556ce31.jpg" alt="Pistachio Rose Cake">
+  </div>
+
+  <!-- Price Table -->
+  <table>
+    <caption>All Our Crumb N' Chill Cakes</caption>
+    <tr>
+      <th>Cake Name</th>
+      <th>Price (₹)</th>
+    </tr>
+    <tr><td>Chocolate Fudge Cake</td><td>500</td></tr>
+    <tr><td>Red Velvet Cake</td><td>650</td></tr>
+    <tr><td>Nutella Cake</td><td>600</td></tr>
+    <tr><td>Blueberry Cake</td><td>500</td></tr>
+    <tr><td>Mix Fruit Cake</td><td>520</td></tr>
+    <tr><td>Ras Malai Cake</td><td>600</td></tr>
+    <tr><td>White Forest Cake</td><td>500</td></tr>
+    <tr><td>Tiramisu Cake</td><td>700</td></tr>
+    <tr><td>Ferrero Rocher Cake</td><td>800</td></tr>
+    <tr><td>Lotus Biscoff Cheesecake</td><td>750</td></tr>
+    <tr><td>Oreo Overload Cake</td><td>650</td></tr>
+    <tr><td>Pistachio Rose Cake</td><td>700</td></tr>
+  </table>
+
+  <!-- Footer -->
+  <footer>
+    <p>Explore our selection of cakes, brownies, and macarons, each crafted with care to bring a smile to your face.</p>
+    <p><a href="index.html">Home Page</a> | <a href="orderpage.html">Order Page</a></p>
+    <p>© 2023 Crumb N' Chill. All rights reserved.</p>
+    <p>Contact us: 999999999</p>
+  </footer>
+
+</body>
+</html>
